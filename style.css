@@ -1,0 +1,40 @@
+h1 {
+    color: rgb(92, 92, 231);
+    font-size: 50px;
+    text-align: center;
+
+    font-family:'Gill Sans', 'Trebuchet MS', sans-serif;
+
+    margin-top: 200px;
+    background-color: black;
+    padding: 50px;
+    border: 5px solid white;
+    margin: 50px;
+}
+
+p {
+    color: white;
+    margin: 0px;
+}
+
+img {
+    width:200px;
+}
+
+body {
+    background-color: rgb(63, 60, 76);
+}
+
+span {
+    font-size: 30px;
+    color: white;
+}
+
+img {
+    display: block;
+    justify-self: center;
+}
+
+a {
+    color: white;
+}

@@ -1,6 +1,14 @@
-if(true) {
-    let a = 0 // Försvinner efter kodblocket
-    var b = 0 // Lever kvar efter kodblocket
-}
+let button = document.querySelector("button")
+let input = document.querySelector("input")
+let list = document.querySelector("ul")
 
-let c = b // Riskerar odefinerad data
+button.addEventListener("click", function() {
+    let text = input.value
+    if(text === "") return
+
+    let listItem = document.createElement("li")
+    listItem.innerText = text
+
+    list.appendChild(listItem)
+    input.value = ""
+})

@@ -1,6 +1,6 @@
 <?php
 
-$name = "Elliot"; // Deklarerar en variabel
+$index = $_GET["index"];
 
 ?>
 
@@ -13,7 +13,7 @@ $name = "Elliot"; // Deklarerar en variabel
 </head>
 <body>
     <p>
-        <?php echo "Hej $name"; ?>
+        <?php echo "Du har valt index nr $index"; ?>
     </p>
 </body>
 </html>

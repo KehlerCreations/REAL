@@ -13,8 +13,10 @@ $name = $_GET["name"];
     <title>Document</title>
 </head>
 <body>
-    <p>
-        <?php echo "hej $name, du har valt index nr $index"; ?>
-    </p>
+    <form method="POST">
+        <input type="text">
+        <input type="password">
+        <button type="submit">Logga in</button>
+    </form>
 </body>
 </html>

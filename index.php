@@ -1,7 +1,6 @@
 <?php
 
-$value = 1; // Deklarerar en variabel
-echo $value; // Skriver värdet i HTML-koden
+$name = "Elliot"; // Deklarerar en variabel
 
 ?>
 
@@ -13,6 +12,8 @@ echo $value; // Skriver värdet i HTML-koden
     <title>Document</title>
 </head>
 <body>
-    
+    <p>
+        <?php echo "Hej $name"; ?>
+    </p>
 </body>
 </html>

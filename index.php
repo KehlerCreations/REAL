@@ -1,9 +1,7 @@
 <?php
 
-phpinfo();
-
-echo "Hej!";
-
+$value = 1; // Deklarerar en variabel
+echo $value; // Skriver värdet i HTML-koden
 
 ?>
 

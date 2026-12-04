@@ -1,6 +1,6 @@
 <?php
 
-$value = $_GET["value"];
+$user = $_GET["user"];
 
 ?>
 
@@ -12,13 +12,13 @@ $value = $_GET["value"];
     <title>Document</title>
 </head>
 <body>
-    <?php echo "Önskelista för användare $value:" ?>
+    <?php echo "Önskelista för användare $user:" ?>
     <ol>
-        <?php if($value === 1):?>
+        <?php if($user === 1):?>
             <li>Bok</li>
             <li>Tandkräm</li>
             <li>Banan</li>
-        <?php elseif($value === 2):?>
+        <?php elseif($user === 2):?>
             <li>Bil</li>
             <li>Dator</li>
             <li>Fjäder</li>

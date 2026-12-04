@@ -1,10 +1,6 @@
 <?php
 
-$username = $_POST["username"];
-$password = $_POST["password"];
-
-echo $username;
-echo $password;
+$value = $_GET["value"];
 
 ?>
 
@@ -16,10 +12,20 @@ echo $password;
     <title>Document</title>
 </head>
 <body>
-    <form method="POST">
-        <input type="text" name="username" placeholder="Username">
-        <input type="password" name="password" placeholder="Password">
-        <button type="submit">Logga in</button>
-    </form>
+    <?php echo "Önskelista för användare $value:" ?>
+    <ol>
+        <?php if($value === 1):?>
+            <li>Bok</li>
+            <li>Tandkräm</li>
+            <li>Banan</li>
+        <?php elseif($value === 2):?>
+            <li>Bil</li>
+            <li>Dator</li>
+            <li>Fjäder</li>
+        <?php endif; ?>
+    </ol>
+
+    
+
 </body>
 </html>

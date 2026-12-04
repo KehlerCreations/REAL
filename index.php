@@ -14,11 +14,11 @@ $user = $_GET["user"];
 <body>
     <?php echo "Önskelista för användare $user:" ?>
     <ol>
-        <?php if($user === 1):?>
+        <?php if($user == 1):?>
             <li>Bok</li>
             <li>Tandkräm</li>
             <li>Banan</li>
-        <?php elseif($user === 2):?>
+        <?php elseif($user == 2):?>
             <li>Bil</li>
             <li>Dator</li>
             <li>Fjäder</li>

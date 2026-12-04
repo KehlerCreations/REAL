@@ -22,6 +22,8 @@ $value = $_GET["value"];
             <li>Bil</li>
             <li>Dator</li>
             <li>Fjäder</li>
+        <?php else:?>
+            <li>Listan är tom.</li>
         <?php endif; ?>
     </ol>
 

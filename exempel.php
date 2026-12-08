@@ -1,14 +1,8 @@
 <?php
 session_start();
 
-$_SESSION["list"] = [
-    1,
-    "Hej",
-    true
-];
-
-
-
+$input = $_GET["input"];
+array_push($_SESSION["list"], $input);
 
 ?>
 

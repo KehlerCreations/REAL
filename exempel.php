@@ -24,5 +24,11 @@ $ålder = $_GET["age"];
         <p>Oj så gammal du är :O</p>
         <p>Oj så gammal du är :O</p>
     <?php endif; ?>
+    <?php if($ålder <= 50): ?>
+        <p>Oj så ung du är :O</p>
+        <p>Oj så ung du är :O</p>
+        <p>Oj så ung du är :O</p>
+        <p>Oj så ung du är :O</p>
+    <?php endif; ?>
 </body>
 </html>

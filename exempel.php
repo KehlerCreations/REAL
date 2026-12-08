@@ -19,7 +19,7 @@ $_SESSION["list"] = [
 </head>
 <body>
     <ul>
-        <?php for($i=0; $i<$_SESSION["list"]->count; $i++): ?>
+        <?php for($i=0; $i<count($_SESSION["list"]); $i++): ?>
             <li><?php echo $_SESSION["list"][$i]; ?></li>
         <?php endfor; ?>
     </ul>

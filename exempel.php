@@ -18,5 +18,10 @@ $_SESSION["list"] = [
     <title>Document</title>
 </head>
 <body>
+    <ul>
+        <?php for($i=0; $i<$_SESSION["list"]->count; $i++): ?>
+            <li><?php echo $_SESSION["list"][$i]; ?></li>
+        <?php endfor; ?>
+    </ul>
 </body>
 </html>

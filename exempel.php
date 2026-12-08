@@ -1,6 +1,9 @@
 <?php
-$namn = "Elliot";
+$namn = $_GET["name"];
 $ålder = 26;
+
+// Associative Array | Key-value pairs
+
 ?>
 
 <!DOCTYPE html>

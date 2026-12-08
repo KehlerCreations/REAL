@@ -12,6 +12,12 @@ $user = $_GET["user"];
     <title>Document</title>
 </head>
 <body>
+    <nav>
+        <ul>
+            <li><a href="?user=1">Användare 1</a></li>
+            <li><a href="?user=2">Användare 2</a></li>
+        </ul>
+    </nav>
     <?php echo "Önskelista för användare $user:" ?>
     <ol>
         <?php if($user == 1):?>

@@ -1,11 +1,6 @@
 <?php
-session_start();
 
-if(isset($_GET["input"])) {
-    $input = $_GET["input"];
-    array_push($_SESSION["list"], $input);
-}
-
+$amount = $_GET["amount"];
 
 ?>
 
@@ -17,10 +12,10 @@ if(isset($_GET["input"])) {
     <title>Document</title>
 </head>
 <body>
-    <ul>
-        <?php for($i=0; $i<count($_SESSION["list"]); $i++): ?>
-            <li><?php echo $_SESSION["list"][$i]; ?></li>
+    <ol>
+        <?php for($i=0; $i<$amount; $i++): ?>
+            <li>Hej</li>
         <?php endfor; ?>
-    </ul>
+    </ol>
 </body>
 </html>

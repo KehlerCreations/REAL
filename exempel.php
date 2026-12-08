@@ -15,6 +15,6 @@ $ålder = $_GET["age"];
 </head>
 <body>
     <h1>Välkommen <?php echo $namn; ?>.</h1>
-    <h1>Du är <?php echo $ålder; ?>år gammal.</h1>
+    <h1>Du är <?php echo $ålder; ?> år gammal.</h1>
 </body>
 </html>

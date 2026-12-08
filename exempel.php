@@ -2,6 +2,8 @@
 $namn = $_GET["name"];
 $ålder = $_GET["age"];
 
+
+
 // $_GET är en Associative Array (Key-value pairs)
 
 ?>
@@ -16,5 +18,6 @@ $ålder = $_GET["age"];
 <body>
     <h1>Välkommen <?php echo $namn; ?>.</h1>
     <h1>Du är <?php echo $ålder; ?> år gammal.</h1>
+    <?php if($ålder > 50) echo "Oj så gammal du är :O"; ?>
 </body>
 </html>

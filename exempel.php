@@ -1,7 +1,7 @@
 <?php
 session_start();
 
-if($isset($_GET["input"])) {
+if(isset($_GET["input"])) {
     $input = $_GET["input"];
     array_push($_SESSION["list"], $input);
 }

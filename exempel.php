@@ -1,9 +1,9 @@
 <?php
 session_start();
 
-$_SESSION["list"] = {
+$_SESSION["list"] = [
     1, 2, 3, 4
-};
+];
 
 
 

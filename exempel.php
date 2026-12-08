@@ -18,6 +18,11 @@ $ålder = $_GET["age"];
 <body>
     <h1>Välkommen <?php echo $namn; ?>.</h1>
     <h1>Du är <?php echo $ålder; ?> år gammal.</h1>
-    <?php if($ålder > 50) echo "Oj så gammal du är :O"; ?>
+    <?php if($ålder > 50): ?>
+        <p>Oj så gammal du är :O</p>
+        <p>Oj så gammal du är :O</p>
+        <p>Oj så gammal du är :O</p>
+        <p>Oj så gammal du är :O</p>
+    <?php endif; ?>
 </body>
 </html>

@@ -1,10 +1,12 @@
 <?php
-$namn = $_GET["name"];
-$ålder = $_GET["age"];
+session_start();
+
+$_SESSION["list"] = {
+    1, 2, 3, 4
+};
 
 
 
-// $_GET är en Associative Array (Key-value pairs)
 
 ?>
 
@@ -16,19 +18,5 @@ $ålder = $_GET["age"];
     <title>Document</title>
 </head>
 <body>
-    <h1>Välkommen <?php echo $namn; ?>.</h1>
-    <h1>Du är <?php echo $ålder; ?> år gammal.</h1>
-    <?php if($ålder > 50): ?>
-        <p>Oj så gammal du är :O</p>
-        <p>Oj så gammal du är :O</p>
-        <p>Oj så gammal du är :O</p>
-        <p>Oj så gammal du är :O</p>
-    <?php endif; ?>
-    <?php if($ålder <= 50): ?>
-        <p>Oj så ung du är :O</p>
-        <p>Oj så ung du är :O</p>
-        <p>Oj så ung du är :O</p>
-        <p>Oj så ung du är :O</p>
-    <?php endif; ?>
 </body>
 </html>

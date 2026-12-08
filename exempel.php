@@ -1,6 +1,7 @@
 <?php
 
 $amount = $_GET["amount"];
+if($amount > 100) $amount = 100;
 
 ?>
 

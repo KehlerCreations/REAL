@@ -2,7 +2,9 @@
 session_start();
 
 $_SESSION["list"] = [
-    1, 2, 3, 4
+    1,
+    "Hej",
+    true
 ];
 
 

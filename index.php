@@ -1,18 +1,22 @@
 <?php
+session_start();
 
-$inmatat_lösenord = $_GET["password"]; // Användarens inmatning.
-$rätt_lösenord = "ABC123_"; // Definierar rätt lösenord.
+$inmatat_lösenord = $_GET["password"];
+$rätt_lösenord = "ABC123_";
 
-if(isset($_GET["password"])) { // Ser om "password"-nyckeln är definierad.
-    if($inmatat_lösenord == $rätt_lösenord) { // Jämför variablerna
-        echo "Du har loggat in."; // Berättar att användaren har loggat in.
-    } else {
-        echo "Fel lösenord."; // Berättar att lösenordet är fel.
-    }
+if(isset($_SESSION["logged_in"])) {
+    echo "Du är inloggad.";
 } else {
-    echo "Vänligen skriv ditt lösenord.";
+    if(isset($_GET["password"])) {
+        if($inmatat_lösenord == $rätt_lösenord) {
+            echo "Du har loggat in.";
+        } else {
+            echo "Fel lösenord.";
+        }
+    } else {
+        echo "Vänligen skriv ditt lösenord.";
+    }
 }
-
 ?>
 
 

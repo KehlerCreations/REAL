@@ -11,7 +11,7 @@ if($_SERVER["REQUEST_METHOD"] == "POST") {
         $_SESSION["logged_in"] = true;
         $_SESSION["username"] = $username;
         $message = "Du loggade in.";
-    } else {
+    } else { // Om lösenordet är fel.
         $message = "Fel lösenord.";
     }
 }
@@ -43,7 +43,7 @@ if(isset($_SESSION["logged_in"])) {
             <button type="submit">LOGGA IN</button>
         </form>
     <?php endif; ?>
-    
+
     <?php echo $message; ?>
 </body>
 </html>

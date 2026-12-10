@@ -1,8 +1,18 @@
 <?php
 
-$user = $_GET["user"];
+$inmatat_lösenord = $_GET["password"];
+$rätt_lösenord = "ABC123_";
+
+if($inmatat_lösenord == $rätt_lösenord) {
+    // Loggar in användaren
+    echo "Du har loggat in.";
+} else {
+    echo "Fel lösenord.";
+}
 
 ?>
+
+
 
 <!DOCTYPE html>
 <html lang="en">
@@ -12,28 +22,6 @@ $user = $_GET["user"];
     <title>Document</title>
 </head>
 <body>
-    <nav>
-        <ul>
-            <li><a href="?user=1">Användare 1</a></li>
-            <li><a href="?user=2">Användare 2</a></li>
-        </ul>
-    </nav>
-    <?php echo "Önskelista för användare $user:" ?>
-    <ol>
-        <?php if($user == 1):?>
-            <li>Bok</li>
-            <li>Tandkräm</li>
-            <li>Banan</li>
-        <?php elseif($user == 2):?>
-            <li>Bil</li>
-            <li>Dator</li>
-            <li>Fjäder</li>
-        <?php else:?>
-            <li>Listan är tom.</li>
-        <?php endif; ?>
-    </ol>
-
     
-
 </body>
 </html>

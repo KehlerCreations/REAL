@@ -7,11 +7,11 @@ $message = "";
 if($_SERVER["REQUEST_METHOD"] == "POST") {
     $username = $_POST["username"];
     $password = $_POST["password"];
-    if($password == $correctPassword) { // Logga in.
+    if($password == $correctPassword) {
         $_SESSION["logged_in"] = true;
         $_SESSION["username"] = $username;
         $message = "Du loggade in.";
-    } else { // Om lösenordet är fel.
+    } else {
         $message = "Fel lösenord.";
     }
 }
@@ -37,13 +37,13 @@ if(isset($_SESSION["logged_in"])) {
         <a href="logout.php">Logga ut</a>
     <?php endif; ?>
 
-    <?php if(!isset($_SESSION["logged_in"])): ?>
+    <?php if(!isset($_SESSION["logged_in"])) { ?>
         <form action="index.php" method="POST">
             <input type="text" name="username">
             <input type="password" name="password">
             <button type="submit">LOGGA IN</button>
         </form>
-    <?php endif; ?>
+    <?php } ?>
 
     <?php echo $message; ?>
 </body>

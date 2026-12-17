@@ -4,6 +4,10 @@
 
 $conn = new mysqli("localhost", "elliot", "ABC123_", "store");
 
+$sql = "INSERT INTO users (username, password)
+VALUES ('test_1', '12345')";
+
+$conn->query($sql);
 
 ?>
 

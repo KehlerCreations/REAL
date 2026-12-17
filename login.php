@@ -1,5 +1,7 @@
 <?php
 
+session_start();
+
 // Klient -> Server -> Databas -> Server -> Klient
 
 $conn = new mysqli("localhost", "elliot",
@@ -14,7 +16,10 @@ if($_SERVER["REQUEST_METHOD"] === "POST") {
             AND password='$password'";
     
     $result = $conn->query($sql);
-    echo $result->num_rows;
+    if($result->num_rows === 1) {
+        $_SESSION["logged_in"] = true;
+        echo "Du har loggat in.";
+    }
 }
 
 ?>

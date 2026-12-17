@@ -9,10 +9,11 @@ if($_SERVER["REQUEST_METHOD"] === "POST") {
     $username = $_POST["username"];
     $password = $_POST["password"];
 
-    $sql = "INSERT INTO users (username, password)
-    VALUES ('$username', '$password')";
+    $sql = "SELECT * FROM users";
 
-    $conn->query($sql);
+    $result = $conn->query($sql);
+
+    
 }
 
 ?>
@@ -26,7 +27,7 @@ if($_SERVER["REQUEST_METHOD"] === "POST") {
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <form action="index.php" method="POST">
+    <form action="login.php" method="POST">
         <input type="text" name="username" placeholder="username">
         <input type="password" name="password" placeholder="password">
         <button type="submit">LOG IN</button>

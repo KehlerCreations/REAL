@@ -1,19 +1,3 @@
-<?php
-
-// Klient -> Server -> Databas -> Server -> Klient
-
-$conn = new mysqli("localhost", "elliot", "ABC123_", "store");
-
-$username = $_POST["username"];
-$password = $_POST["password"];
-
-$sql = "INSERT INTO users (username, password)
-VALUES ('$username', '$password')";
-
-$conn->query($sql);
-
-?>
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -22,10 +6,7 @@ $conn->query($sql);
     <title>Document</title>
 </head>
 <body>
-    <form action="index.php" method="POST">
-        <input type="text" name="username" placeholder="username">
-        <input type="password" name="password" placeholder="password">
-        <button type="submit">REGISTER</button>
-    </form>
+    <a href="register.php">Register an account.</a>
+    <a href="login.php">Login to existing account.</a>
 </body>
 </html>

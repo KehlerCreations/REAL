@@ -9,7 +9,10 @@ if($_SERVER["REQUEST_METHOD"] === "POST") {
     $username = $_POST["username"];
     $password = $_POST["password"];
 
-    $sql = "SELECT * FROM users WHERE username='$username'";
+    $sql = "SELECT * FROM users
+            WHERE username='$username'
+            AND password='$password'";
+    
     $result = $conn->query($sql);
     echo $result->num_rows;
 }

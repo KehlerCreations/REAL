@@ -1,6 +1,4 @@
 <?php
-session_start();
-$correctPassword = "ABC123_";
 
 $message = "";
 
@@ -18,7 +16,6 @@ if($_SERVER["REQUEST_METHOD"] == "POST") {
 
 if(isset($_SESSION["logged_in"])) {
     $username = $_SESSION["username"];
-}
 
 ?>
 
@@ -30,21 +27,5 @@ if(isset($_SESSION["logged_in"])) {
     <title>Document</title>
 </head>
 <body>
-    <?php if(isset($_SESSION["logged_in"])): ?>
-        <h1>
-            Välkommen, <?php echo $username; ?>
-        </h1>
-        <a href="logout.php">Logga ut</a>
-    <?php endif; ?>
-
-    <?php if(!isset($_SESSION["logged_in"])) { ?>
-        <form action="index.php" method="POST">
-            <input type="text" name="username">
-            <input type="password" name="password">
-            <button type="submit">LOGGA IN</button>
-        </form>
-    <?php } ?>
-
-    <?php echo $message; ?>
 </body>
 </html>

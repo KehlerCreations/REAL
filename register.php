@@ -5,13 +5,15 @@
 $conn = new mysqli("localhost", "elliot",
 "ABC123_", "store");
 
-$username = $_POST["username"];
-$password = $_POST["password"];
-
-$sql = "INSERT INTO users (username, password)
-VALUES ('$username', '$password')";
-
-$conn->query($sql);
+if($_SERVER["REQUEST_METHOD"] === "POST") {
+    $username = $_POST["username"];
+    $password = $_POST["password"];
+    
+    $sql = "INSERT INTO users (username, password)
+    VALUES ('$username', '$password')";
+    
+    $conn->query($sql);
+}
 
 ?>
 
@@ -21,6 +23,7 @@ $conn->query($sql);
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <form action="index.php" method="POST">

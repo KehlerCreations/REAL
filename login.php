@@ -5,13 +5,15 @@
 $conn = new mysqli("localhost", "elliot",
 "ABC123_", "store");
 
-$username = $_POST["username"];
-$password = $_POST["password"];
+if($_SERVER["REQUEST_METHOD"] === "POST") {
+    $username = $_POST["username"];
+    $password = $_POST["password"];
 
-$sql = "INSERT INTO users (username, password)
-VALUES ('$username', '$password')";
+    $sql = "INSERT INTO users (username, password)
+    VALUES ('$username', '$password')";
 
-$conn->query($sql);
+    $conn->query($sql);
+}
 
 ?>
 

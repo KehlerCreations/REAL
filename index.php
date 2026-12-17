@@ -1,21 +1,9 @@
 <?php
 
-$message = "";
+// Klient -> Server -> Databas -> Server -> Klient
 
-if($_SERVER["REQUEST_METHOD"] == "POST") {
-    $username = $_POST["username"];
-    $password = $_POST["password"];
-    if($password == $correctPassword) {
-        $_SESSION["logged_in"] = true;
-        $_SESSION["username"] = $username;
-        $message = "Du loggade in.";
-    } else {
-        $message = "Fel lösenord.";
-    }
-}
+$conn = new mysqli("localhost", "elliot", "ABC123_", "store");
 
-if(isset($_SESSION["logged_in"])) {
-    $username = $_SESSION["username"];
 
 ?>
 

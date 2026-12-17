@@ -23,8 +23,8 @@ $conn->query($sql);
 </head>
 <body>
     <form action="index.php" method="POST">
-        <input type="text" name="username">
-        <input type="password" name="password">
+        <input type="text" name="username" placeholder="username">
+        <input type="password" name="password" placeholder="password">
         <button type="submit">REGISTER</button>
     </form>
 </body>
